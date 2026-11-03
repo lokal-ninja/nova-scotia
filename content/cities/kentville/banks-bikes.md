@@ -1,5 +1,5 @@
 ---
 title: "Banks Bikes"
-url: /wolfville/banks-bikes/
+url: /kentville/banks-bikes/
 shop: bicycle
 ---
