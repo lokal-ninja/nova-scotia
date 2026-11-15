@@ -1,6 +1,6 @@
 ---
 title: Aylesford
 url: /aylesford/
-latitude: 45.028
-longitude: -64.836
+latitude: 45.03
+longitude: -64.837
 ---
