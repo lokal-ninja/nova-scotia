@@ -1,6 +1,6 @@
 ---
 title: Falmouth
 url: /falmouth/
-latitude: 44.994
-longitude: -64.15
+latitude: 44.996
+longitude: -64.152
 ---
